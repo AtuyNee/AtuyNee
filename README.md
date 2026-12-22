@@ -1,3 +1,5 @@
+**English** | [Bahasa Indonesia](README.id.md)
+
 # Hi, I'm Atuy 👋
 
 I like tinkering with small tools, personal websites, and cloud sandboxes.
